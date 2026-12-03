@@ -95,4 +95,4 @@ DDD를 처음부터 완벽하게 적용하는 건 어려웠지만, 하나하나 
 
 📌 자세한 유즈케이스는`UseCase.md`, 코드와 흐름은 GitHub 이슈/PR 및 커밋 내역을 참고해주세요.
 
-<p align="right">[![방문자 수](https://hits.sh/github.com/msk226/DDD-Study.svg?label=방문자&color=FF6B6B&labelColor=555555&style=flat-square)](https://hits.sh/github.com/msk226/DDD-Study/)</p>
+<p align="right"><a href="https://hits.sh/github.com/msk226/DDD-Study/"><img alt="방문자 수" src="https://hits.sh/github.com/msk226/DDD-Study.svg?label=%EB%B0%A9%EB%AC%B8%EC%9E%90&amp;color=FF6B6B&amp;labelColor=555555&amp;style=flat-square"></a></p>

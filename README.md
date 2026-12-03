@@ -94,3 +94,5 @@ feat[UC-04]: Question 페이징 조회 유즈 케이스 엔드포인트 작성
 DDD를 처음부터 완벽하게 적용하는 건 어려웠지만, 하나하나 구조를 명확히 하고 책임을 정리해가면서 왜 도메인 중심 설계가 유지보수성과 확장성에서 중요한지 몸소 느낄 수 있는 과정이었습니다.
 
 📌 자세한 유즈케이스는`UseCase.md`, 코드와 흐름은 GitHub 이슈/PR 및 커밋 내역을 참고해주세요.
+
+<p align="right">[![방문자 수](https://hits.sh/github.com/msk226/DDD-Study.svg?label=방문자&color=FF6B6B&labelColor=555555&style=flat-square)](https://hits.sh/github.com/msk226/DDD-Study/)</p>
